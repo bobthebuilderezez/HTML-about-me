@@ -201,7 +201,7 @@
     <ul class="tags">
       <li>Ice Skating</li>
       <li>Swimming</li>
-      <li>Jazz Drums</li>
+      <li>Jazz Drum</li>
       <li>Tech &amp; Practical Builds</li>
       <li>3 Dogs &amp; 2 Rabbits</li>
     </ul>
